@@ -182,12 +182,13 @@
                 },
                 collect: {
                     t: "Information Collection & Purpose",
-                    p1: "1. **Usage Data**: We collect anonymized diagnostics and usage telemetry via Apple's standard analytics system solely to monitor and improve app stability. No personally identifiable information is included.",
-                    p2: "2. **In-App Purchases**: The app offers a one-time purchase to permanently remove advertisements. Transaction details and payment processing are securely handled by Apple StoreKit. We do not collect or store your billing or credit card details. Please refer to the <a class='legal-link' href='https://www.apple.com/legal/privacy/' target='_blank'>Apple Privacy Policy</a>."
+                    p1: "1. <strong>App analytics</strong>: We use Google Analytics for Firebase to understand how the app is used and improve it. It may collect app and device information, an app installation identifier, approximate location, and usage events. Events include completed card displays, point balances, rewarded ad completion, and when a user chooses to watch later. Card titles and text are excluded from analytics.",
+                    p2: "2. **In-App Purchases**: The app offers a one-time purchase to permanently remove advertisements. Transaction details and payment processing are securely handled by Apple StoreKit. We do not collect or store your billing or credit card details. Please refer to the <a class='legal-link' href='https://www.apple.com/legal/privacy/' target='_blank'>Apple Privacy Policy</a>.",
+                    p3: "3. <strong>Advertising</strong>: We use Google AdMob to serve banner and optional rewarded ads. Google may use device identifiers, approximate location, ad interactions, and diagnostics for ad delivery, measurement, and fraud prevention. On iOS, access to the advertising identifier for tracking depends on your tracking permission. For details, see <a class='legal-link' href='https://policies.google.com/technologies/partner-sites?hl=en' target='_blank' rel='noopener noreferrer'>How Google uses information from sites or apps that use its services</a>."
                 },
                 privacy: {
-                    t: "Handling of Data (100% Local)",
-                    p: "Your privacy is our highest priority. All text cards you create and custom settings are stored strictly locally on your device and your personal iCloud storage. We do not own or operate any external servers, meaning your personal text cards and private data never leave your control."
+                    t: "Storage of Card Content",
+                    p: "Card titles and text are stored on your device. The app does not send card content to its analytics or advertising providers."
                 },
                 terms: {
                     t: "Terms of Use",
@@ -211,12 +212,13 @@
                 },
                 collect: {
                     t: "収集する情報と利用目的",
-                    p1: "1. **利用データ**: アプリのクラッシュ防止および安定性向上のため、Appleが提供する標準のアナリティクスシステムを介して、個人を特定できない匿名の利用ログを収集する場合があります。",
-                    p2: "2. **アプリ内課金**: 本アプリは、広告を非表示にするための「買い切り型（ワンタイム購入）」のアプリ内購入を提供しています。決済処理はすべてAppleの提供する安全なStoreKitの仕組みを介して行われ、開発者がユーザーのクレジットカード情報や決済情報を収集・保持することはありません。詳細は<a class='legal-link' href='https://www.apple.com/legal/privacy/' target='_blank'>Appleプライバシーポリシー</a>をご確認ください。"
+                    p1: "1. <strong>アプリの利用状況の分析</strong>。アプリの利用状況を把握し、機能を改善するため、Google Analytics for Firebaseを利用します。アプリや端末の情報、インストールを識別するID、おおよその位置情報、操作イベントが収集される場合があります。操作イベントには、カード表示の完了、ポイント残高、リワード広告の視聴完了、広告案内で「あとで」を選んだことが含まれます。カードのタイトルや本文は分析に送信しません。",
+                    p2: "2. **アプリ内課金**: 本アプリは、広告を非表示にするための「買い切り型（ワンタイム購入）」のアプリ内購入を提供しています。決済処理はすべてAppleの提供する安全なStoreKitの仕組みを介して行われ、開発者がユーザーのクレジットカード情報や決済情報を収集・保持することはありません。詳細は<a class='legal-link' href='https://www.apple.com/legal/privacy/' target='_blank'>Appleプライバシーポリシー</a>をご確認ください。",
+                    p3: "3. <strong>広告</strong>。バナー広告と任意で視聴できるリワード広告の配信にGoogle AdMobを利用します。広告の配信、効果測定、不正防止のため、Googleが端末の識別子、おおよその位置情報、広告への反応、診断情報を利用する場合があります。iOSでトラッキングに使う広告識別子へのアクセスは、トラッキングの許可設定に従います。詳細は<a class='legal-link' href='https://policies.google.com/technologies/partner-sites?hl=ja' target='_blank' rel='noopener noreferrer'>Googleのサービスを使用するサイトやアプリから収集した情報の使用</a>をご覧ください。"
                 },
                 privacy: {
-                    t: "データの管理（完全ローカル完結）",
-                    p: "本アプリはプライバシーを最優先に設計されています。ユーザーが作成したカードのテキストや設定情報は、すべてお使いのデバイス内および個人のiCloudにのみ安全に保存されます。外部サーバーを一切使用していないため、プライベートな要望や個人情報が外部に送信されることはありません。"
+                    t: "カードの内容の保存",
+                    p: "カードのタイトルや本文は端末内に保存されます。カードの内容を分析や広告の提供事業者に送信することはありません。"
                 },
                 terms: {
                     t: "利用規約",
@@ -249,6 +251,7 @@
             <h2>${content.collect.t}</h2>
             <p>${content.collect.p1}</p>
             <p>${content.collect.p2}</p>
+            <p>${content.collect.p3}</p>
         </section>
 
         <section>
